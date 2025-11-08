@@ -14,11 +14,11 @@ export default function CameraSliderDashboard() {
   
   const wsRef = useRef(null);
 
-  const [slideDistance, setSlideDistance] = useState(500);
+  const [slideDistance, setSlideDistance] = useState(550);
   const [slideFeedrate, setSlideFeedrate] = useState(1500);
   const [panAngle, setPanAngle] = useState(75);
   const [panFeedrate, setPanFeedrate] = useState(3000);
-  const [comboDistance, setComboDistance] = useState(1000);
+  const [comboDistance, setComboDistance] = useState(550);
   const [comboAngle, setComboAngle] = useState(75);
   const [comboFeedrate, setComboFeedrate] = useState(3000);
 
